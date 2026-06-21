@@ -16,9 +16,11 @@ buildNumber.properties
 # JDT-specific (Eclipse Java Development Tools)
 .classpath
 
+
 # NetBeans
 nbproject/private/
 nb-configuration.xml
 
 # macOS
 .DS_Store
+
